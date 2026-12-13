@@ -1,0 +1,5 @@
+streamlit
+google-genai
+gTTS
+huggingface_hub
+pillow
